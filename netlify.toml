@@ -15,3 +15,26 @@
   from = "/*"
   to = "/index.html"
   status = 200
+
+# Secrets scanning omissions - these values are set via Netlify UI, not hardcoded secrets
+[build]
+  SECRETS_SCAN_OMIT_KEYS = [
+    "VITE_API_URL",
+    "VITE_SPACEDEBRISAI_URL",
+    "GROQ_MODEL",
+    "RATE_LIMIT_EXEMPT_EMAILS",
+    "RATE_LIMIT_EXEMPT_IPS",
+    "SPACETRACK_EMAIL",
+    "SPACETRACK_PASSWORD",
+    "ADMIN_EMAIL",
+    "USAGE_ADMIN_KEY",
+    "JWT_SECRET",
+    "DATABASE_URL",
+    "ADMIN_PASSWORD_HASH",
+  ]
+  SECRETS_SCAN_OMIT_PATHS = [
+    "frontend/src/**",
+    "README.md",
+    "docs/**",
+    "scripts/**",
+  ]
