@@ -105,3 +105,5 @@ htmlcov/
 
 # ── Vercel ───────────────────────────────────────────────────
 .vercel/
+.netlify.env
+netlify.env
