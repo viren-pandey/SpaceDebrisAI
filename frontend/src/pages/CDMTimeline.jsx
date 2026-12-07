@@ -239,7 +239,7 @@ export default function CDMTimeline() {
                           <span>Miss Distance (km)</span>
                           <span className="chart-legend">
                             <span className="legend-dot high" />
-                            Pc > 1e-4
+                            Pc &gt; 1e-4
                             <span className="legend-dot low" />
                             Below threshold
                           </span>
@@ -295,7 +295,7 @@ export default function CDMTimeline() {
         <div className="section-card">
           <h2 className="section-title">High Risk Conjunctions</h2>
           <p className="section-desc">
-            Conjunction events with Pc > 1e-4 (maneuver threshold).
+            Conjunction events with Pc &gt; 1e-4 (maneuver threshold).
             These pairs may require operator action.
           </p>
 
@@ -358,7 +358,7 @@ export default function CDMTimeline() {
           <div className="explanation-item">
             <h4>Maneuver Threshold</h4>
             <p>
-              Pc > 1e-4 (1 in 10,000) is the typical threshold for satellite operators to
+              Pc &gt; 1e-4 (1 in 10,000) is the typical threshold for satellite operators to
               consider avoidance maneuvers. Above 1e-3, immediate action is usually required.
             </p>
           </div>
