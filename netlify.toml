@@ -1,0 +1,17 @@
+[build]
+  command = "cd frontend && npm run build"
+  publish = "frontend/dist"
+
+[context.deploy-preview]
+  command = "cd frontend && npm run build"
+  publish = "frontend/dist"
+
+[context.branch-deploy]
+  command = "cd frontend && npm run build"
+  publish = "frontend/dist"
+
+# Redirect all to index.html for client-side routing
+[[redirects]]
+  source = "/*"
+  destination = "/index.html"
+  status = 200
