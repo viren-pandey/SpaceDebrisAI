@@ -1,23 +1,6 @@
 [build]
   command = "cd frontend && npm install && npm run build"
   publish = "frontend/dist"
-
-[context.deploy-preview]
-  command = "cd frontend && npm install && npm run build"
-  publish = "frontend/dist"
-
-[context.branch-deploy]
-  command = "cd frontend && npm install && npm run build"
-  publish = "frontend/dist"
-
-# Redirect all to index.html for client-side routing
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-
-# Secrets scanning omissions - these values are set via Netlify UI, not hardcoded secrets
-[build]
   SECRETS_SCAN_OMIT_KEYS = [
     "VITE_API_URL",
     "VITE_SPACEDEBRISAI_URL",
@@ -38,3 +21,17 @@
     "docs/**",
     "scripts/**",
   ]
+
+[context.deploy-preview]
+  command = "cd frontend && npm install && npm run build"
+  publish = "frontend/dist"
+
+[context.branch-deploy]
+  command = "cd frontend && npm install && npm run build"
+  publish = "frontend/dist"
+
+# Redirect all to index.html for client-side routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
